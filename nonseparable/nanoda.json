@@ -1,0 +1,22 @@
+{
+  "use_stdin": true,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "num_threads": 2,
+  "pp_declars": [
+    "ChebyshevSpecification.general_is_false",
+    "ChebyshevCandidate.chebyshev_counterexample"
+  ],
+  "pp_to_stdout": true,
+  "pp_options": {
+    "proofs": false,
+    "width": 120
+  },
+  "print_success_message": true
+}
